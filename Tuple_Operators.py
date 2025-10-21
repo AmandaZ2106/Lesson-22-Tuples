@@ -1,0 +1,12 @@
+tuple=(40,True,"Python")
+print(tuple)
+tuplex=(2,5,3,46,75,1)
+tuplex=tuplex+(3,)
+print(tuplex)
+tuple=(1,20,30,40,50,10,10)
+print(tuple.count(10))
+tuplex=(2,4,6,8,10,12,14)
+slice=tuplex[4:9]
+print(slice)
+slice=tuplex[:5]
+print(slice)
